@@ -1,23 +1,23 @@
 # Chang-Min Lee
 
-I’m an integrated M.S.–Ph.D. student in Artificial Intelligence at Korea University’s MAI Lab.
+I’m an integrated M.S.–Ph.D. student in Artificial Intelligence at Korea University’s [MAI Lab](http://mailab.korea.ac.kr/).
 
-**Research interests.** My current work focuses on EEG-based visual decoding. I’m also interested in motor decoding and intracortical brain–computer interfaces.
+I work on neural decoding for brain–computer interfaces, with a current focus on EEG-based visual decoding. I’m also interested in motor decoding and intracortical BCIs.
 
-**Long-term goal.** I want to use computational models to study how the brain represents perception and movement.
+Longer term, I want to use computational models of neural activity to understand how the brain represents what we see and the movements we intend to make.
 
-[Email](mailto:lbrightjade@korea.ac.kr) · [Personal email](mailto:ckdals1380@gmail.com) · [LinkedIn](https://www.linkedin.com/in/changmin-lee-brightjade) · [ORCID](https://orcid.org/0009-0006-9187-7108)
+[Email](mailto:lbrightjade@korea.ac.kr) · [Personal email](mailto:ckdals1380@gmail.com) · [LinkedIn](https://www.linkedin.com/in/changmin-lee-brightjade) · [Google Scholar](https://scholar.google.com/citations?user=HAbsylwAAAAJ)
 
 <details>
-<summary>Publications and Presentations</summary>
+<summary><strong>Publications and Presentations</strong></summary>
 
-### Publications
+**Publications**
 
 - **Define-Align-Fuse: Dual-Stream EEG-Vision Alignment using Hierarchical CLIP Representation.** IEEE BCI Winter, 2026. [Paper](https://doi.org/10.1109/BCI69045.2026.11435103)
 - **Emotion Recognition from rPPG via Physiologically Inspired Temporal Encoding and Attention-Based Curriculum Learning.** *Sensors*, 2025. [Paper](https://doi.org/10.3390/s25133995) · [Code](https://github.com/LeeChangmin0310/ReMOTION-Temporal)
 - **Text2VR: A Modular Pipeline for Interactive VR Scenes from a Single Text Prompt.** *Journal of Computer Games and Contents*, 2025. [Paper](https://doi.org/10.22819/kscg.2025.38.8.004)
 
-### Conference Presentations
+**Conference Presentations**
 
 - **Reusing Macaque Intracortical Data for Human Motor Decoding: Direct Decoder Reuse versus Human-Specific Training.** Poster, APCMBE 2026. [Abstract](https://www.apcmbe2026.org/index.php?ACT=View_Abs&GP=program%2Fdaily&SH=NON&num=P-T07-0608)
 - **Brain-Inspired Dual-Stream Fusion for EEG-to-Image Retrieval.** Poster, KOSOMBE Fall Conference 2025. [Proceedings](https://www.kosombe.or.kr/register/2025_fall/file/ebook.pdf?v=251206)
@@ -27,23 +27,26 @@ I’m an integrated M.S.–Ph.D. student in Artificial Intelligence at Korea Uni
 </details>
 
 <details>
-<summary>Education and Experience</summary>
+<summary><strong>Education and Experience</strong></summary>
 
-### Education
+**Education**
 
 - **Korea University** · Integrated M.S.–Ph.D. in Artificial Intelligence (Mar 2026–present)
 - **Sangmyung University** · Bachelor’s degree in Human-Centered Artificial Intelligence (Mar 2020–Feb 2026)
 
-### Research Experience
+**Research Experience**
 
-- **Graduate Researcher**, MAI Lab, Korea University (Mar 2026–present) · Neural decoding for brain–computer interfaces.
-- **Research Intern**, MAI Lab, Korea University (Aug 2025–Feb 2026) · EEG-based visual decoding.
-- **Research Intern**, Research Center of Emotion Contents Technology, Sangmyung University (Jan–Oct 2025) · Affective computing with physiological signals.
+- **Graduate Researcher**, MAI Lab, Korea University (Mar 2026–present)  
+  Neural decoding for brain–computer interfaces.
+- **Research Intern**, MAI Lab, Korea University (Aug 2025–Feb 2026)  
+  EEG-based visual decoding.
+- **Research Intern**, Research Center of Emotion Contents Technology, Sangmyung University (Jan–Oct 2025)  
+  Affective computing with physiological signals.
 
 </details>
 
 <details>
-<summary>Honors and Awards</summary>
+<summary><strong>Honors and Awards</strong></summary>
 
 - **Best all-round performance**, [EEG/EMG Foundation Challenge 2026](https://neural-interfaces26.github.io/awards.html) · Yneuro cross-track team award, KU_MAILAB · NeurIPS 2026
 - **18th place**, [EEG Foundation Challenge](https://eeg2025.github.io/) · Cross-Task Decoding, NeurIPS 2025
@@ -56,11 +59,10 @@ I’m an integrated M.S.–Ph.D. student in Artificial Intelligence at Korea Uni
 </details>
 
 <details>
-<summary>Tools and Study Repositories</summary>
+<summary><strong>Tools and Study Repositories</strong></summary>
 
-Python · PyTorch · Jupyter · Git · Docker · Linux
-
-[Study repositories](https://github.com/Changmin-Study)
+- Python · PyTorch · Jupyter · Git · Docker · Linux
+- [Study repositories](https://github.com/Changmin-Study)
 
 </details>
 
