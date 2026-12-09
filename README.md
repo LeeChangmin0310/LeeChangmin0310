@@ -6,43 +6,37 @@ I’m an integrated M.S.–Ph.D. student in Artificial Intelligence at Korea Uni
 
 **Long-term goal.** I want to use computational models to study how the brain represents perception and movement.
 
-[University email](mailto:lbrightjade@korea.ac.kr) · [Personal email](mailto:ckdals1380@gmail.com) · [LinkedIn](https://www.linkedin.com/in/changmin-lee-brightjade) · [ORCID](https://orcid.org/0009-0006-9187-7108)
-
-## Selected Work
-
-- **Define–Align–Fuse** · EEG-to-image retrieval · IEEE BCI 2026 · [Paper](https://doi.org/10.1109/BCI69045.2026.11435103)
-- **ReMOTION-Temporal** · rPPG-based emotion recognition · Sensors 2025 · [Paper](https://doi.org/10.3390/s25133995) · [Code](https://github.com/LeeChangmin0310/ReMOTION-Temporal)
+[Email](mailto:lbrightjade@korea.ac.kr) · [Personal email](mailto:ckdals1380@gmail.com) · [LinkedIn](https://www.linkedin.com/in/changmin-lee-brightjade) · [ORCID](https://orcid.org/0009-0006-9187-7108)
 
 <details>
-<summary>Publications</summary>
+<summary>Publications and Presentations</summary>
 
 ### Brain–Computer Interfaces and Affective Computing
 
 - **Define--Align--Fuse: Dual-Stream EEG-Vision Alignment using Hierarchical CLIP Representation** <br/>
   ***CM. Lee**, JM. Kim, Y. Choi, W. Choi, TE. Kam†.* <br/>
-  ✅ **Status:** Published in *2026 14th International Conference on Brain-Computer Interface (IEEE BCI Winter 2026)*, pp. 1-5. (Oral Presentation) <br/>
-  🔗 [Paper Link](https://doi.org/10.1109/BCI69045.2026.11435103) <br/>
-  📝 **Note:** (†: Corresponding Author)
-
-- **Brain-Inspired Dual-Stream Fusion for EEG-to-Image Retrieval** <br/>
-  ***C. Lee**\*, JM. Kim\*, W. Choi, Y. Choi, TE. Kam†.* <br/>
-  ✅ **Status:** Published in *Proceedings of the 2025 KOSOMBE Fall Conference* (Poster Presentation). <br/>
-  🔗 [Proceedings (pp. 306-307)](https://www.kosombe.or.kr/register/2025_fall/file/ebook.pdf?v=251206) <br/>
-  📝 **Note:** (*: Co-first Author, †: Corresponding Author)
+  Published in *2026 14th International Conference on Brain-Computer Interface (IEEE BCI Winter 2026)*, pp. 1-5. (Oral Presentation) <br/>
+  [Paper](https://doi.org/10.1109/BCI69045.2026.11435103) <br/>
+  (†: Corresponding Author)
 
 - **Emotion Recognition from rPPG via Physiologically Inspired Temporal Encoding** <br/>
   ***C. Lee**, H. Lee, M. Whang†.* <br/>
-  ✅ **Status:** Published in *Sensors (SCIE)*, 25(13), 3995, 2025. <br/>
-  🔗 [Paper Link](https://doi.org/10.3390/s25133995) <br/>
-  📝 **Note:** (†: Corresponding Author)
+  Published in *Sensors (SCIE)*, 25(13), 3995, 2025. <br/>
+  [Paper](https://doi.org/10.3390/s25133995) · [Code](https://github.com/LeeChangmin0310/ReMOTION-Temporal) <br/>
+  (†: Corresponding Author)
 
 ### Generative AI and Virtual Reality
 
 - **Text2VR: A Modular Pipeline for Interactive VR Scenes from a Single Text Prompt** <br/>
   ***CM. Lee**\*, S. Myoung\*, M. An\*, Y. Jin\*, EC. Lee†.* <br/>
-  ✅ **Status:** Published in *Journal of Korea Computer Game Society (KCI)*, 38(8), 31-41, 2025. <br/>
-  🔗 [Paper Link](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003287442) <br/>
-  📝 **Note:** (*: Co-first Author, †: Corresponding Author)
+  Published in *Journal of Korea Computer Game Society (KCI)*, 38(8), 31-41, 2025. <br/>
+  [Paper](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003287442) <br/>
+  (*: Co-first Author, †: Corresponding Author)
+
+### Conference Presentations
+
+- **Reusing Macaque Intracortical Data for Human Motor Decoding: Direct Decoder Reuse versus Human-Specific Training** · Poster, APCMBE 2026 · [Abstract](https://www.apcmbe2026.org/index.php?ACT=View_Abs&GP=program%2Fdaily&SH=NON&num=P-T07-0608)
+- **Brain-Inspired Dual-Stream Fusion for EEG-to-Image Retrieval** · Poster, KOSOMBE 2025 · [Conference proceedings](https://www.kosombe.or.kr/register/2025_fall/file/ebook.pdf?v=251206)
 
 [Personal website](https://leechangmin0310.github.io)
 
@@ -152,26 +146,6 @@ I’m an integrated M.S.–Ph.D. student in Artificial Intelligence at Korea Uni
 </p>
 
 [Study repositories](https://github.com/Changmin-Study)
-
-</details>
-
-<details>
-<summary>GitHub Activity</summary>
-
-<div align="center">
-    <a href="https://github.com/LeeChangmin0310">
-        <img src="https://github-stats-alpha.vercel.app/api?username=LeeChangmin0310&cc=60,706b6b,000000&tc=ffffff&ic=ffffff&bc=00000000"><br/>
-    </a>
-</div>
-<div align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=LeeChangmin0310&show_icons=true&include_all_commits=true&count_private=true&cache_seconds=1800&bg_color=60,706b6b,000000&title_color=ffffff&text_color=ffffff" width="50%"/>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeeChangmin0310&layout=compact&hide_progress=true&bg_color=60,706b6b,000000&title_color=ffffff&text_color=ffffff" width="46.5%"/>
-</div>
-<div align="center">
-    <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-        <img src="https://github-readme-activity-graph.vercel.app/graph?username=LeeChangmin0310&theme=high-contrast&hide_border=true" width="98%"/>
-    </a>
-</div>
 
 </details>
 
